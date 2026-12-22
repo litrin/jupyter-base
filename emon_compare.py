@@ -25,4 +25,4 @@ class EMONCompare:
             tmp = tmp[metric].dropna()
             tmp.plot(ax=axs[i], grid=True, title = "%s - (%s)" % (metric,tag))
 
-            i+=1
+            i+=1 
